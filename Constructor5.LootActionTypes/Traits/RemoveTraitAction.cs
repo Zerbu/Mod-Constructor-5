@@ -14,10 +14,11 @@ namespace Constructor5.LootActionTypes.Traits
     public class RemoveTraitAction : LootAction
     {
         public RemoveTraitAction() => GeneratedLabel = "Remove Trait";
-
+           
         [AutoTuneComplexChance]
         public ComplexChance Chance { get; set; } = new ComplexChance();
-
+        
+        [AutoTuneEnum("subject")]
         public string Participant { get; set; }
         public Reference Trait { get; set; } = new Reference();
 
